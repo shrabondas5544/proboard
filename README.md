@@ -1,73 +1,45 @@
-# React + TypeScript + Vite
+# ProBoard - Modern Project Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![ProBoard Screenshot](./public/proboard-screenshot.jpg) <!-- Optional: Add a screenshot here later -->
 
-Currently, two official plugins are available:
+**ProBoard** is a functional, beautifully designed Project Management Dashboard built purely with React, TypeScript, and Vite. It serves as a comprehensive frontend application utilizing `localStorage` to persist comprehensive task boards, roadmaps, and analytics without the need for a backend connection.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+* **Project Handling:** Create, browse, and switch between multiple separated projects seamlessly.
+* **Kanban Task Board:** Fully featured drag-and-drop capability. Move tasks between "Todo", "In Progress", and "Done" columns.
+* **Gantt Chart Roadmap:** Scrollable roadmap view automatically mapping your task start dates and due dates to a responsive visual timeline.
+* **Analytics Dashboard:** Actionable insights built natively using inline SVGs, showing Status Distributions, Priority Breakdowns, and Project Health scores.
+* **Modals & Forms:** Fully fleshed out creation flows for new projects and granular tasks.
+* **Glassmorphic Design:** Modern, sleek interface tailored with custom vanilla CSS constraints for a polished "SaaS" appearance.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+First, ensure you have Node.js installed, then execute the following commands to run the project locally.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2. **Run the development server:**
+    ```bash
+    npm run dev
+    ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3. **Open the App:** Navigate to `http://localhost:5173` to view it in your browser.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🛠️ Technology Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+*   **React 18**
+*   **TypeScript**
+*   **Vite** configuration (fast HMR)
+*   **Lucide React** (icons)
+*   **Vanilla CSS** (No heavy utility frameworks, raw custom UI)
+*   **LocalStorage API** (for state persistence)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 💡 How it works under the hood
+The architecture revolves heavily around a central `useProjectData` hook, demonstrating competent state management and derived state metrics natively within React.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+_Built with ❤️ for a seamless, front-end intensive project management experience._
