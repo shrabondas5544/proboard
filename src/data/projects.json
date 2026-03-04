@@ -1,0 +1,22 @@
+[
+    {
+        "id": "proj-1",
+        "name": "E-Commerce Platform",
+        "description": "Build a full-stack e-commerce platform with product catalog, cart, and checkout."
+    },
+    {
+        "id": "proj-2",
+        "name": "Social Media App",
+        "description": "Develop a social media application with feeds, profiles, and messaging."
+    },
+    {
+        "id": "proj-3",
+        "name": "Learning Management System",
+        "description": "Create an LMS with course management, quizzes, and student tracking."
+    },
+    {
+        "id": "proj-4",
+        "name": "Healthcare Portal",
+        "description": "Design a healthcare management portal for patients and doctors."
+    }
+]

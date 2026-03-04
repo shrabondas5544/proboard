@@ -1,0 +1,114 @@
+.roadmap-container {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow-x: auto;
+    overflow-y: auto;
+    flex: 1;
+    min-height: 0;
+    margin-top: 16px;
+}
+
+.roadmap-grid {
+    display: flex;
+    flex-direction: column;
+    min-width: max-content;
+}
+
+.roadmap-header {
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.03);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.roadmap-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.roadmap-row {
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.roadmap-row:hover {
+    background: rgba(255, 255, 255, 0.015);
+}
+
+.task-label-col {
+    width: 250px;
+    min-width: 250px;
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.9);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    background: #12121e;
+    position: sticky;
+    left: 0;
+    z-index: 5;
+}
+
+.task-title-truncate {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.timeline-col-header {
+    display: flex;
+    height: 44px;
+}
+
+.timeline-col {
+    display: flex;
+    position: relative;
+    padding: 8px 0;
+    height: 44px;
+    background-image: repeating-linear-gradient(to right, transparent, transparent 39px, rgba(255, 255, 255, 0.03) 39px, rgba(255, 255, 255, 0.03) 40px);
+}
+
+.date-marker {
+    width: 40px;
+    min-width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.4);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.gantt-bar {
+    position: absolute;
+    height: 28px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    padding: 0 8px;
+    opacity: 0.9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+    cursor: default;
+}
+
+.gantt-bar:hover {
+    transform: translateY(-2px);
+    opacity: 1;
+}
+
+.bar-label {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.empty-roadmap {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.3);
+    padding: 40px;
+}
